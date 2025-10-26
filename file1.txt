@@ -21,3 +21,8 @@ and we have completed how to commit the file
 
 and we learned how to check the diff between the files on staging and working directory's
 
+
+&
+
+and we have learned how to push and pull the repo and how to create a branch and merge the branch.
+
