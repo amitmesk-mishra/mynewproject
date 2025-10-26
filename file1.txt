@@ -11,4 +11,13 @@ I am now trying to learn the Gitlab.
 
 as of now i have learned the how to create a git repo.
 
+&
+
+
+
+and we have completed how to commit the file
+
+&
+
+and we learned how to check the diff between the files on staging and working directory's
 
