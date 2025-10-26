@@ -1,0 +1,14 @@
+Hi Team,
+
+
+This is the my first project.
+
+&
+
+I am now trying to learn the Gitlab.
+
+&
+
+as of now i have learned the how to create a git repo.
+
+
